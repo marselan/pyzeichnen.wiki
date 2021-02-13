@@ -5,7 +5,7 @@
 
 
 ### Description
-This is a basic 3D rendering engine implemented in Python3. The scenes were created in Blender and exported as .obj files (WaveFront geometry format). Currently is under development. To solve the visibility problem, it uses the painter's algorithm, which I'm going to replace it for the Newell's algorithm, which deals with the overlapping of polygons in a better way. Also, I'm going to replace the current shading algorithm with the Phong reflection model. Once finished, the final step is to port the implementation to Swift, in order to use it in iOS and Mac OS.
+This is a basic 3D rendering engine implemented in Python3. The scenes were created in Blender and exported as .obj files (WaveFront geometry format). Currently is under development. To solve the visibility problem, it uses the painter's algorithm, which I'm going to replace with the Newell's algorithm, which deals with the overlapping of polygons in a better way. Also, I'm going to replace the current shading algorithm with the Phong reflection model. Once finished, the final step is to port the implementation to Swift, in order to use it in iOS and Mac OS.
 
 
 ### Steps to follow to install and run the app:
